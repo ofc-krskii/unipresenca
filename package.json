@@ -1,0 +1,13 @@
+{
+  "name": "unipresenca-monorepo",
+  "version": "1.0.0",
+  "description": "UniPresença — Plataforma Universitária de Gestão Inteligente e Assinatura Digital de Presenças",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backend run start:dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "seed": "npm --prefix backend run prisma:seed",
+    "start": "npm --prefix backend run start:prod"
+  }
+}
